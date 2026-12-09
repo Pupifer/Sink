@@ -30,7 +30,12 @@
     "download_qr_code": "下载二维码",
     "change_qr_color": "更改二维码颜色",
     "qr": {
-      "text_alternative": "{url} 的二维码"
+      "text_alternative": "{url} 的二维码",
+      "logo_label": "Logo",
+      "logo_none": "无",
+      "logo_site": "网站图标",
+      "logo_upload": "上传…",
+      "logo_choose_file": "选择图片…"
     },
     "expired": "已过期",
     "unsafe": "不安全链接",

@@ -30,7 +30,12 @@
     "download_qr_code": "Descarregar código QR",
     "change_qr_color": "Alterar cor do código QR",
     "qr": {
-      "text_alternative": "Código QR para {url}"
+      "text_alternative": "Código QR para {url}",
+      "logo_label": "Logótipo",
+      "logo_none": "Nenhum",
+      "logo_site": "Ícone do site",
+      "logo_upload": "Carregar…",
+      "logo_choose_file": "Escolher imagem…"
     },
     "expired": "Expirado",
     "unsafe": "Link não seguro",

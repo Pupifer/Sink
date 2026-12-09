@@ -30,7 +30,12 @@
     "download_qr_code": "QR 코드 다운로드",
     "change_qr_color": "QR 코드 색상 변경",
     "qr": {
-      "text_alternative": "{url}의 QR 코드"
+      "text_alternative": "{url}의 QR 코드",
+      "logo_label": "로고",
+      "logo_none": "없음",
+      "logo_site": "사이트 아이콘",
+      "logo_upload": "업로드…",
+      "logo_choose_file": "이미지 선택…"
     },
     "expired": "만료됨",
     "unsafe": "안전하지 않은 링크",

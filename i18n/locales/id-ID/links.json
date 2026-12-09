@@ -30,7 +30,12 @@
     "download_qr_code": "Unduh Kode QR",
     "change_qr_color": "Ubah warna QR",
     "qr": {
-      "text_alternative": "Kode QR untuk {url}"
+      "text_alternative": "Kode QR untuk {url}",
+      "logo_label": "Logo",
+      "logo_none": "Tidak ada",
+      "logo_site": "Ikon situs",
+      "logo_upload": "Unggah…",
+      "logo_choose_file": "Pilih gambar…"
     },
     "expired": "Kedaluwarsa",
     "unsafe": "Tautan tidak aman",

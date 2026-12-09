@@ -30,7 +30,12 @@
     "download_qr_code": "下載 QR code",
     "change_qr_color": "更改 QR code 顏色",
     "qr": {
-      "text_alternative": "{url} 的 QR Code"
+      "text_alternative": "{url} 的 QR Code",
+      "logo_label": "Logo",
+      "logo_none": "無",
+      "logo_site": "網站圖示",
+      "logo_upload": "上傳…",
+      "logo_choose_file": "選擇圖片…"
     },
     "expired": "已過期",
     "unsafe": "不安全連結",

@@ -30,7 +30,12 @@
     "download_qr_code": "Tải mã QR",
     "change_qr_color": "Thay đổi màu mã QR",
     "qr": {
-      "text_alternative": "Mã QR cho {url}"
+      "text_alternative": "Mã QR cho {url}",
+      "logo_label": "Logo",
+      "logo_none": "Không",
+      "logo_site": "Biểu tượng trang",
+      "logo_upload": "Tải lên…",
+      "logo_choose_file": "Chọn ảnh…"
     },
     "expired": "Đã hết hạn",
     "unsafe": "Liên kết không an toàn",

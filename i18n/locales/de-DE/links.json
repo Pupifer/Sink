@@ -30,7 +30,12 @@
     "download_qr_code": "QR-Code herunterladen",
     "change_qr_color": "QR-Code-Farbe ändern",
     "qr": {
-      "text_alternative": "QR-Code für {url}"
+      "text_alternative": "QR-Code für {url}",
+      "logo_label": "Logo",
+      "logo_none": "Keins",
+      "logo_site": "Website-Symbol",
+      "logo_upload": "Hochladen…",
+      "logo_choose_file": "Bild auswählen…"
     },
     "expired": "Abgelaufen",
     "unsafe": "Unsicherer Link",
