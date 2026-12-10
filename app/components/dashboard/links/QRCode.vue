@@ -28,9 +28,11 @@ function logoFor(choice: LogoChoice): string {
   return ''
 }
 
-// A logo covers part of the code, so use the highest error correction then.
+// Without a logo, use medium error correction so the code has as few
+// (larger) dots as possible. A logo covers part of the code, so use the
+// highest level then.
 function qrOptionsFor(logo: string) {
-  return { typeNumber: 0 as const, mode: 'Byte' as const, errorCorrectionLevel: logo ? 'H' as const : 'Q' as const }
+  return { typeNumber: 0 as const, mode: 'Byte' as const, errorCorrectionLevel: logo ? 'H' as const : 'M' as const }
 }
 
 function pickLogoFile() {
@@ -66,11 +68,11 @@ const options = {
   margin: 10,
   qrOptions: qrOptionsFor(initialLogo),
   imageOptions: { hideBackgroundDots: true, imageSize: QR_LOGO_SIZE, margin: 2, crossOrigin: 'anonymous' },
-  dotsOptions: { type: 'dots' as const, color: '#000000' },
+  dotsOptions: { type: 'square' as const, color: '#000000' },
   backgroundOptions: { color: '#ffffff' },
   image: initialLogo || undefined,
-  cornersSquareOptions: { type: 'extra-rounded' as const, color: '#000000' },
-  cornersDotOptions: { type: 'dot' as const, color: '#000000' },
+  cornersSquareOptions: { type: 'square' as const, color: '#000000' },
+  cornersDotOptions: { type: 'square' as const, color: '#000000' },
 }
 
 const qrCode = new QRCodeStyling(options)
@@ -83,9 +85,9 @@ const qrCodeEl = useTemplateRef<HTMLElement>('qrCodeEl')
 
 function updateColor(newColor: string) {
   qrCode.update({
-    dotsOptions: { type: 'dots' as const, color: newColor },
-    cornersSquareOptions: { type: 'extra-rounded' as const, color: newColor },
-    cornersDotOptions: { type: 'dot' as const, color: newColor },
+    dotsOptions: { type: 'square' as const, color: newColor },
+    cornersSquareOptions: { type: 'square' as const, color: newColor },
+    cornersDotOptions: { type: 'square' as const, color: newColor },
   })
 }
 
