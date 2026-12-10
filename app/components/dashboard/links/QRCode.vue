@@ -30,9 +30,9 @@ function logoFor(choice: LogoChoice): string {
 
 // Without a logo, use medium error correction so the code has as few
 // (larger) dots as possible. A logo covers part of the code, so use the
-// highest level then.
+// next level up then (tested to scan with logos at QR_LOGO_SIZE).
 function qrOptionsFor(logo: string) {
-  return { typeNumber: 0 as const, mode: 'Byte' as const, errorCorrectionLevel: logo ? 'H' as const : 'M' as const }
+  return { typeNumber: 0 as const, mode: 'Byte' as const, errorCorrectionLevel: logo ? 'Q' as const : 'M' as const }
 }
 
 function pickLogoFile() {

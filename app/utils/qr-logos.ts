@@ -16,6 +16,6 @@ export const QR_LOGO_PRESETS: QRLogoPreset[] = [
 ]
 
 // Share of the QR code's width the centre logo may take. Kept small so the
-// code stays easy to scan; error correction is raised to H whenever a logo
+// code stays easy to scan; error correction is raised to Q whenever a logo
 // is shown.
-export const QR_LOGO_SIZE = 0.25
+export const QR_LOGO_SIZE = 0.2
